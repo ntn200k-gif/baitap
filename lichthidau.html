@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lịch thi đấu - SEA Games 33</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">SEA GAMES 33</div>
+        <div class="menu">
+            <a href="index.html">Trang chủ</a>
+            <a href="tintuc.html">Tin tức</a>
+            <a href="bangxephang.html">Bảng xếp hạng</a>
+            <a href="lichthidau.html">Lịch thi đấu</a>
+            <a href="lienhe.html">Liên hệ</a>
+        </div>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Lịch thi đấu bóng đá</h2>
+
+    <!-- Bộ lọc -->
+    <div class="filters">
+        <select id="groupFilter" onchange="filterMatches()">
+            <option value="all">Tất cả bảng</option>
+            <option value="A">Bảng A</option>
+            <option value="B">Bảng B</option>
+        </select>
+
+        <select id="teamFilter" onchange="filterMatches()">
+            <option value="all">Tất cả đội</option>
+            <option value="Vietnam">Việt Nam</option>
+            <option value="Thailand">Thái Lan</option>
+            <option value="Indonesia">Indonesia</option>
+            <option value="Malaysia">Malaysia</option>
+        </select>
+
+        <input type="date" id="dateFilter" onchange="filterMatches()">
+    </div>
+
+    <!-- Danh sách trận -->
+    <div class="match-list">
+
+        <div class="match" data-group="A" data-team="Vietnam Thailand" data-date="2026-12-02">
+            <h3>Bảng A</h3>
+            <p>02/12/2026 - Việt Nam vs Thái Lan</p>
+        </div>
+
+        <div class="match" data-group="A" data-team="Indonesia Malaysia" data-date="2026-12-03">
+            <h3>Bảng A</h3>
+            <p>03/12/2026 - Indonesia vs Malaysia</p>
+        </div>
+
+        <div class="match" data-group="B" data-team="Thailand Malaysia" data-date="2026-12-04">
+            <h3>Bảng B</h3>
+            <p>04/12/2026 - Thái Lan vs Malaysia</p>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2026 SEA Games 33 Football
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
